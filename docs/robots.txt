@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-Sitemap: https://www.depannage-maz.fr/sitemap.xml
+Sitemap: https://yankeeeae.github.io/depannage-maz/sitemap.xml

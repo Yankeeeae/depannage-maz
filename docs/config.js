@@ -28,7 +28,7 @@ window.DEPANNAGE_MAZ = {
     "Intervention rapide sur site",
   ],
   /** URL publique une fois le site en ligne (sans slash final) */
-  siteUrl: "https://www.depannage-maz.fr",
+  siteUrl: "https://yankeeeae.github.io/depannage-maz",
   services: [
     {
       id: "depannage",
