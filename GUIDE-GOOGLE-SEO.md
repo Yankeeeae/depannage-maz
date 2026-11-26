@@ -1,12 +1,12 @@
 # Guide Google & SEO — Dépannage Maz
 
-Ce guide complète le site dans le dossier `site/`. Objectif : apparaître sur Google Maps et dans les recherches du type **« dépannage + votre ville »**.
+Ce guide complète le site dans le dossier `docs/`. Objectif : apparaître sur Google Maps et dans les recherches du type **« dépannage + votre ville »**.
 
 ---
 
 ## 1. Remplir vos infos sur le site (obligatoire)
 
-Ouvrez `site/config.js` et remplacez :
+Ouvrez `docs/config.js` et remplacez :
 
 | Champ | Exemple |
 |--------|---------|
@@ -23,20 +23,20 @@ Ouvrez `site/config.js` et remplacez :
 
 ## 2. Publier le site en ligne
 
-Le dossier `site/` est prêt à être hébergé tel quel (HTML statique).
+Le dossier `docs/` est prêt à être hébergé tel quel (HTML statique).
 
 ### Option simple — Netlify Drop
 
 1. Créez un compte sur [netlify.com](https://www.netlify.com/)
 2. Allez dans **Sites → Add new site → Deploy manually**
-3. Glissez-déposez le dossier `site/`
+3. Glissez-déposez le dossier `docs/`
 4. Notez l’URL (ex. `https://quelquechose.netlify.app`)
 5. Plus tard : branchez un nom de domaine (`depannage-maz.fr`)
 
 ### Autres options
 
 - **Vercel** : import du dossier / dépôt Git
-- **OVH / Hostinger / o2switch** : upload FTP du contenu de `site/` à la racine web
+- **OVH / Hostinger / o2switch** : upload FTP du contenu de `docs/` à la racine web
 
 Après publication, mettez à jour `siteUrl` dans `config.js` **et** les balises `canonical` / Open Graph / `sitemap.xml` / `robots.txt` avec la vraie URL (remplacez `https://www.depannage-maz.fr`).
 
@@ -58,7 +58,7 @@ Lien officiel : [https://business.google.com](https://business.google.com)
 
 ### Photos à ajouter (fort impact)
 
-- Logo (fichier `site/assets/logo.png`)
+- Logo (fichier `docs/assets/logo.png`)
 - Véhicule / dépanneuse
 - Interventions (avec accord client)
 - Photo de couverture sombre + orange pour coller à la marque
@@ -125,7 +125,7 @@ Quand vous aurez la ville exacte, mettez-la dans les `title` / `description` HTM
 
 ## 8. Prévisualiser le site en local
 
-Double-cliquez `site/index.html` ou, dans un terminal :
+Double-cliquez `docs/index.html` ou, dans un terminal :
 
 ```bash
 cd "site"
