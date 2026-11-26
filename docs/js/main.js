@@ -140,6 +140,11 @@
         addressRegion: c.address.region,
         addressCountry: c.address.country,
       },
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: 49.140628,
+        longitude: 2.274231,
+      },
       openingHoursSpecification: {
         "@type": "OpeningHoursSpecification",
         dayOfWeek: [
@@ -156,7 +161,10 @@
       },
       areaServed: c.zones,
       priceRange: "€€",
+      sameAs: [c.siteUrl],
     };
+    if (c.siret) data.taxID = c.siret;
+    if (c.legalName) data.legalName = c.legalName;
     const script = document.createElement("script");
     script.type = "application/ld+json";
     script.id = "schema-local";

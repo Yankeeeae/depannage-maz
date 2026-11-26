@@ -1,34 +1,37 @@
 /**
- * Dépannage Maz — infos à personnaliser
- * Remplace les valeurs ci-dessous (téléphone, ville, etc.)
- * puis republie le site. Elles alimentent le site, les CTA et le SEO.
+ * Dépannage Maz — infos entreprise
  */
 window.DEPANNAGE_MAZ = {
   name: "Dépannage Maz",
-  legalName: "Dépannage Maz",
-  tagline: "Dépannage & remorquage immédiat 24h/24",
+  legalName: "AA MECALINE MOTORS",
+  tagline: "Dépannage & remorquage 24h/24 — Beaumont-sur-Oise & Val-d'Oise",
   phone: "07 54 91 33 75",
   phoneHref: "tel:+33754913375",
   whatsapp: "33754913375",
   email: "mecalinemotors.contact@gmail.com",
   address: {
-    street: "À compléter",
-    city: "Votre ville",
-    postalCode: "00000",
-    region: "Votre département",
+    street: "12 Rue de la Cimenterie",
+    city: "Beaumont-sur-Oise",
+    postalCode: "95260",
+    region: "Val-d'Oise",
     country: "FR",
   },
   hours: "24h/24 — 7j/7",
   openingHoursSpec: ["Mo-Su 00:00-23:59"],
-  /** Zone d'intervention affichée sur la page Zone */
   zones: [
-    "Votre ville et agglomération",
-    "Communes limitrophes",
-    "Axes routiers principaux",
-    "Intervention rapide sur site",
+    "Beaumont-sur-Oise",
+    "Persan",
+    "Bernes-sur-Oise",
+    "Champagne-sur-Oise",
+    "Mours",
+    "Nointel",
+    "Bruyères-sur-Oise",
+    "Val-d'Oise (95) et environs",
+    "Axes routiers locaux",
   ],
-  /** URL publique une fois le site en ligne (sans slash final) */
   siteUrl: "https://depannage-maz.vercel.app",
+  siret: "99384213700016",
+  siren: "993842137",
   services: [
     {
       id: "depannage",
