@@ -4,13 +4,18 @@
 
   const phoneDisplay = cfg.phone;
   const phoneHref = cfg.phoneHref;
-  const whatsappHref = "https://wa.me/" + cfg.whatsapp;
+  const whatsappHref =
+    "https://api.whatsapp.com/send?phone=" +
+    cfg.whatsapp +
+    "&text=" +
+    encodeURIComponent("Bonjour, j'ai besoin d'un dépannage.");
   const mailto = "mailto:" + cfg.email;
   const fullAddress = [cfg.address.street, cfg.address.postalCode, cfg.address.city]
     .filter(Boolean)
     .join(", ");
 
   document.querySelectorAll("[data-phone]").forEach((el) => {
+    if (el.hasAttribute("data-whatsapp")) return;
     if (el.tagName === "A") {
       el.href = phoneHref;
       if (!el.dataset.keepLabel) el.textContent = phoneDisplay;
@@ -20,11 +25,17 @@
   });
 
   document.querySelectorAll("[data-phone-href]").forEach((el) => {
+    if (el.hasAttribute("data-whatsapp")) return;
     el.href = phoneHref;
   });
 
   document.querySelectorAll("[data-whatsapp]").forEach((el) => {
     el.href = whatsappHref;
+    el.setAttribute("target", "_blank");
+    el.setAttribute("rel", "noopener noreferrer");
+    if (el.dataset.whatsappLabel === "number") {
+      el.textContent = phoneDisplay;
+    }
   });
 
   document.querySelectorAll("[data-email]").forEach((el) => {

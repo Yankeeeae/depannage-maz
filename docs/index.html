@@ -102,9 +102,9 @@
             <a
               class="btn btn-ghost"
               data-whatsapp
-              href="https://wa.me/33754913375"
+              href="https://api.whatsapp.com/send?phone=33754913375"
               target="_blank"
-              rel="noopener"
+              rel="noopener noreferrer"
               >WhatsApp</a
             >
           </div>
@@ -125,7 +125,15 @@
           <div class="contact-band">
             <a class="contact-band-phone" data-phone href="tel:+33754913375">07 54 91 33 75</a>
             <p>
-              WhatsApp <strong>07 54 91 33 75</strong><br />
+              WhatsApp :
+              <a
+                data-whatsapp
+                data-whatsapp-label="number"
+                href="https://api.whatsapp.com/send?phone=33754913375"
+                target="_blank"
+                rel="noopener noreferrer"
+                >07 54 91 33 75</a
+              ><br />
               <a data-email href="mailto:mecalinemotors.contact@gmail.com"
                 >mecalinemotors.contact@gmail.com</a
               >
@@ -160,16 +168,32 @@
           <div class="section-head">
             <h2>Un numéro pour tout</h2>
             <p>
-              Appelez le <a data-phone href="tel:+33754913375">07 54 91 33 75</a> ou écrivez sur
-              WhatsApp. E-mail :
+              Appelez le <a data-phone href="tel:+33754913375">07 54 91 33 75</a> ou
+              <a
+                data-whatsapp
+                href="https://api.whatsapp.com/send?phone=33754913375"
+                target="_blank"
+                rel="noopener noreferrer"
+                >écrivez sur WhatsApp</a
+              >. E-mail :
               <a data-email href="mailto:mecalinemotors.contact@gmail.com"
                 >mecalinemotors.contact@gmail.com</a
               >.
             </p>
           </div>
-          <a class="btn btn-primary btn-call" data-phone-href href="tel:+33754913375"
-            >Appeler maintenant</a
-          >
+          <div class="btn-row">
+            <a class="btn btn-primary btn-call" data-phone-href href="tel:+33754913375"
+              >Appeler maintenant</a
+            >
+            <a
+              class="btn btn-ghost"
+              data-whatsapp
+              href="https://api.whatsapp.com/send?phone=33754913375"
+              target="_blank"
+              rel="noopener noreferrer"
+              >WhatsApp</a
+            >
+          </div>
         </div>
       </section>
     </main>
@@ -205,18 +229,28 @@
     </footer>
 
     <div class="sticky-call">
-      <a
-        class="sticky-call-btn"
-        data-phone-href
-        href="tel:+33754913375"
-        aria-label="SOS — Appeler maintenant Dépannage Maz"
-      >
-        <span class="sticky-sos" aria-hidden="true">
-          <span class="sticky-sos-pulse"></span>
-          <strong>SOS</strong>
-        </span>
-        <span class="sticky-call-label">Appeler maintenant</span>
-      </a>
+      <div class="sticky-call-row">
+        <a
+          class="sticky-call-btn"
+          data-phone-href
+          href="tel:+33754913375"
+          aria-label="SOS — Appeler maintenant"
+        >
+          <span class="sticky-sos" aria-hidden="true">
+            <span class="sticky-sos-pulse"></span>
+            <strong>SOS</strong>
+          </span>
+          <span class="sticky-call-label">Appeler</span>
+        </a>
+        <a
+          class="sticky-wa-btn"
+          data-whatsapp
+          href="https://api.whatsapp.com/send?phone=33754913375"
+          target="_blank"
+          rel="noopener noreferrer"
+          >WhatsApp</a
+        >
+      </div>
     </div>
 
     <script src="config.js"></script>
