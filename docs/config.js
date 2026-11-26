@@ -6,7 +6,7 @@
 window.DEPANNAGE_MAZ = {
   name: "Dépannage Maz",
   legalName: "Dépannage Maz",
-  tagline: "Dépannage & remorquage 24h/24",
+  tagline: "Dépannage & remorquage immédiat 24h/24",
   phone: "07 54 91 33 75",
   phoneHref: "tel:+33754913375",
   whatsapp: "33754913375",
