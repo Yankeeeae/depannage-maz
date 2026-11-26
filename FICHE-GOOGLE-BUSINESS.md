@@ -34,7 +34,7 @@ Dépannage Maz — dépannage automobile et remorquage 24h/24 et 7j/7. Intervent
 ## Photos
 
 1. **Logo** : `docs/assets/logo.png` (déjà prêt, fond transparent)
-2. **Bannière / couverture** : envoie-la dans le chat — on l’ajoute au site et on te dit quoi uploader sur Google
+2. **Bannière / couverture** : `docs/assets/hero.jpg` (photo dépanneuse — à uploader aussi sur Google)
 3. Photos véhicule / interventions (fortement recommandées)
 
 ---
