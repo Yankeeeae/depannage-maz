@@ -365,6 +365,24 @@ p {
   color: var(--orange);
 }
 
+.hero-meta {
+  margin: 0.35rem 0 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.hero-meta a {
+  color: var(--orange);
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.hero-meta strong {
+  color: var(--white);
+  font-weight: 700;
+}
+
 .hero-actions {
   justify-content: center;
   margin-top: 1.25rem;
