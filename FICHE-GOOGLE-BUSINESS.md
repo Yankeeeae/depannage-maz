@@ -15,7 +15,7 @@
 | **Téléphone** | 07 54 91 33 75 |
 | **WhatsApp** | 07 54 91 33 75 (même numéro) |
 | **E-mail** | mecalinemotors.contact@gmail.com |
-| **Site web** | https://yankeeeae.github.io/depannage-maz/ |
+| **Site web** | https://depannage-maz.vercel.app/ |
 | **Horaires** | Ouvert 24h/24, 7j/7 (tous les jours 00:00–24:00) |
 | **Type** | Clients sur place **ou** zone de service (si pas de local fixe) |
 
@@ -46,7 +46,7 @@ Dépannage Maz — dépannage automobile et remorquage 24h/24 et 7j/7. Intervent
 3. Catégorie **Service de dépannage**
 4. Adresse ou **zone de service**
 5. Téléphone **07 54 91 33 75**
-6. Site **https://yankeeeae.github.io/depannage-maz/**
+6. Site **https://depannage-maz.vercel.app/**
 7. Horaires 24h/24
 8. Ajoute logo + bannière
 9. Valide la fiche (SMS sur le 07 54 91 33 75 en général)
